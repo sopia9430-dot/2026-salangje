@@ -256,6 +256,7 @@ body::before{
 .nt li .gap{margin-top:.9em}
 .nt .no{color:var(--pink4);font-weight:700}
 .nt .mark{background:linear-gradient(transparent 55%,#ffd3e3 55%);font-weight:700}
+.nt .mark-y{background:linear-gradient(transparent 45%,#ffe56b 45%);font-weight:700;padding:0 2px}
 .school{text-align:center;margin:26px 0 0}
 .school+.foot{margin-top:18px}
 .school img{display:block;width:46px;margin:0 auto 10px;filter:drop-shadow(0 3px 6px rgba(40,90,170,.25))}
@@ -288,6 +289,11 @@ body::before{
 .tip-sub u small{display:block;font-size:10.5px;color:#7a8fb8;font-family:inherit}
 .tip-sub em{font-style:normal;font-weight:700;color:#d6457f}
 .tip-i p{margin:0;font-size:13px;line-height:1.6;color:#4a5f86;word-break:keep-all}
+.deadline{display:inline-block;color:#e8457c!important;font-family:'Jua';font-weight:400;font-size:15px;letter-spacing:.2px}
+.tl-card,.tl-card *{word-break:keep-all;overflow-wrap:break-word}
+.tl-card span.hl{white-space:nowrap}
+.tl-card span.in{display:inline;margin:0;font-size:inherit;line-height:inherit;word-break:keep-all;overflow-wrap:break-word}
+.tl-card span.hl{display:inline;margin:0;font-size:inherit;line-height:inherit;background:linear-gradient(transparent 45%,#ffe56b 45%);font-weight:700;color:var(--blue2);padding:0 2px}
 .nw{white-space:nowrap}
 .tip-i b,.tip-i p,.tip-sub li span{text-wrap:balance;overflow-wrap:break-word}
 .tip-i p em{font-style:normal;font-weight:700;color:#d6457f}
@@ -365,8 +371,8 @@ body::before{
 
   <div class="sec"><h2>주요 장소</h2></div>
   <div class="card">
-    <div class="hub"><div class="em">🎟️</div><div><b>학생회 본부</b><span>1층 스터디실 (반으로 나눠 운영)</span><span class="ln"><i>쿠폰 교환</i><u><span class="k">현금 → 쿠폰</span> <em class="k">(09:40 ~ 11:20)</em></u></span><span class="ln"><i>쿠폰 환불</i><u><span class="k">남은 쿠폰 → 현금</span> <em class="k">(11:30 ~ 12:00)</em></u></span><span class="ln"><i>학급 부스 정산</i><u><span class="k">11:30 ~ 12:00,</span> <span class="k">학급 부스에서 모은</span> <span class="k">쿠폰을 가져오시면</span> <span class="k">수익금 통계 · 정산 안내</span></u></span><span class="ln"><i>문의 응대</i><u><span class="k">각종 문의사항</span> <span class="k">안내해 드려요</span></u></span></div></div>
-    <div class="hub"><div class="em">📸</div><div><b>포토부스</b><span><span class="k">1층 스터디실 · 추첨권을 들고 오면</span> <span class="k">인생네컷 촬영 가능!</span> <em class="k">(마감 11:20)</em></span></div></div>
+    <div class="hub"><div class="em">🎟️</div><div><b>학생회 본부</b><span>1층 스터디실 (포토부스와 공간을 반씩 나눠 사용)</span><span class="ln"><i>쿠폰 교환</i><u><span class="k">현금 → 쿠폰</span> <em class="k">(09:40 ~ 11:20)</em></u></span><span class="ln"><i>쿠폰 환불</i><u><span class="k">남은 쿠폰 → 현금</span> <em class="k">(11:30 ~ 12:00)</em></u></span><span class="ln"><i>학급 쿠폰 제출</i><u><span class="k">수익 쿠폰을 권종별로</span> <span class="k">분류하고 총수익을</span> <span class="k">기록해 제출</span> <em class="k">(11:30 ~ 12:00)</em></u></span><span class="ln"><i>문의 응대</i><u><span class="k">각종 문의사항</span> <span class="k">안내해 드려요</span></u></span></div></div>
+    <div class="hub"><div class="em">📸</div><div><b>포토부스</b><span><span class="k">1층 스터디실 · 인생네컷</span> <em class="k">(10:00 ~ 11:20)</em><br><span class="k">※ 추첨권 1장당 1회 촬영 가능</span></span></div></div>
     <div class="hub"><div class="em">🔥</div><div><b>야외 먹거리 부스 (화기 사용)</b><span><span class="k">강당 앞 천막 6개 :</span> <span class="k">1-5 · 2-2 · 1-8 · 2-7 · 2-6 · 1-3</span></span></div></div>
     <div class="hub"><div class="em">🏫</div><div><b>교내 체험·음식 부스</b><span><span class="k">본관 2층(1학년) · 3층(2학년)</span> <span class="k">야외 배정 부스를 뺀</span> <span class="k">나머지는 각 반 교실에서</span> <span class="k">운영해요</span></span></div></div>
   </div>
@@ -428,7 +434,7 @@ body::before{
       </div>
       <div class="seat-side">2층<br>우측<b>3학년<br>자유석</b></div>
     </div>
-    <div class="seat-note">1·2학년은 티켓 뒷면 배치도의 우리 반 자리에 앉아요 · 12:55까지 입실!</div>
+    <div class="seat-note">1·2학년은 티켓 뒷면 배치도의 우리 반 자리에 앉아요 · 12:40부터 입장, 12:55까지 착석!</div>
   </div>
 
   <div class="tip">
@@ -466,7 +472,9 @@ body::before{
       <li><span class="mark">현금 거래 불가</span> · 쿠폰으로만 이용해요</li>
       <li><span class="k"><b>당일 쿠폰 구매</b></span> <span class="k">1층 스터디실(학생회 본부)에서</span> <span class="k">현금을 <b>쿠폰</b>으로 교환</span></li>
       <li><span class="mark">교환 09:40 ~ 11:20</span></li>
-      <li><b>남은 쿠폰 정산</b> : <span class="k">학생회 본부에서 <b>11:30 ~ 12:00</b></span> <span class="k">개별적으로 쓰고 남은 쿠폰을</span> <span class="k">가져오면 환불 가능!</span></li>
+      <li><span class="k"><span class="mark-y">쿠폰 제출 · 환불 : 11:30 ~ 12:00</span></span> <span class="k"><span class="mark-y">학생회 본부(스터디실)에서</span></span></li>
+      <li><span class="k"><b>학급</b> : 부스 정리 후</span> <span class="k">수익 쿠폰을 권종별로 분류하고</span> <span class="k">총수익을 기록해 <b>제출</b></span></li>
+      <li><span class="k"><b>개인</b> : 쓰고 남은 쿠폰은</span> <span class="k">가져와서 <b>환불</b></span></li>
     </ul></div></div>
 
   <div class="nt"><div class="nt-ico">💺</div><div>
@@ -474,7 +482,7 @@ body::before{
     <ul>
       <li><b>1·2학년</b> : <span class="k">축제 티켓 뒷면</span> <span class="k">지정 좌석에 착석</span></li>
       <li><b>3학년</b> : 2층 스탠드 자율 착석</li>
-      <li>12:55까지 대강당 입실 완료!</li>
+      <li>12:40부터 대강당 입장 · 12:55까지 착석 완료!</li>
     </ul>
     <p class="nt-note"><span class="k">(좌석 배치도는</span> <span class="k"><b>공연 순서</b> 탭에서 확인 가능)</span></p></div></div>
 
@@ -513,12 +521,12 @@ body::before{
 const SCHEDULE=[
  {s:"08:30",e:"08:40",t:"자율등교 및 학급조회"},
  {s:"08:40",e:"08:50",t:"안전교육 및 학급부스 이동"},
- {s:"08:50",e:"10:00",t:"학급 부스 준비",d:"🎟️ 쿠폰 교환은 09:40부터"},
- {s:"10:00",e:"11:30",t:"학급 부스 운영",d:"🎟️ 쿠폰 교환 · 📸 포토부스<br>모두 11:20 마감",hot:1},
- {s:"11:30",e:"12:00",t:"학급 부스 정리 · 쿠폰 정산"},
+ {s:"08:50",e:"10:00",t:"학급 부스 준비",d:"🎟️ 쿠폰 교환은 09:40부터 가능"},
+ {s:"10:00",e:"11:30",t:"학급 부스 운영",d:"<span class='in'>※ 학생회 본부(스터디실) :</span> <span class='in'>쿠폰 교환 &amp; 포토부스 운영</span> <span class='hl'>11:20 마감</span>",hot:1},
+ {s:"11:30",e:"12:00",t:"부스 정리 · 쿠폰 제출 · 환불",d:"🏫 학급 : 부스 정리 및 수익 쿠폰 제출<br>🙋 개인 : 쓰고 남은 쿠폰 환불<br><span class='in'>※ 제출 &amp; 환불 장소: 학생회 본부(스터디실)</span> <span class='hl'>12:00 마감</span>"},
  {s:"12:00",e:"12:25",t:"점심식사",d:"3학년(앞동) · 2학년(뒷동)",lunch:1},
  {s:"12:25",e:"12:50",t:"점심식사",d:"1학년(앞동)",lunch:1},
- {s:"12:55",e:"13:00",t:"대강당 입실 완료",d:"공연 시작 전 착석!",single:1},
+ {s:"12:40",e:"12:55",t:"대강당 입장",d:"12:40부터 입장 · <span class='hl'>12:55까지 착석 완료!</span>"},
  {s:"13:00",e:"16:20",t:"오후 공연 🎤",d:"1부 90분 / 휴식 / 2부 100분",hot:1},
  {s:"16:20",e:"16:40",t:"청소·정리 및 종례"}
 ];
@@ -619,14 +627,14 @@ function renderBooths(){
       <div class="b-no">${b.n}<small>${b.g}학년</small></div>
       <div class="b-body">
         ${POSTERS[b.n]?`<button class="b-poster" data-poster="${b.n}" aria-label="${b.n} 포스터 크게 보기"><img src="${POSTERS[b.n]}" alt="${b.name} 포스터" loading="lazy"><span>🖼️ 포스터</span></button>`:''}<div class="b-name">${b.name}</div>
-        ${b.song?`<div class="b-song">🎵 ${b.song}</div>`:''}
+        ${b.song?`<div class="b-song">🎵 ${b.song}</div>`:''}
         <div class="b-loc">📍 ${loc(b)}</div>
         ${b.d?`<div class="b-desc">${nwp(b.d)}</div>`:''}
         <div class="tags">
           ${b.tp.map(t=>t==='food'?'<span class="tag food">🍴 음식</span>':'<span class="tag exp">🎮 체험</span>').join('')}
           ${b.out?'<span class="tag out">🔥 야외(강당 앞)</span>':''}
         </div>
-        <ul class="menu${b.m.some(x=>x[0].includes('<br>'))?' wide':''}">${b.m.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul>
+        <ul class="menu${b.m.some(x=>x[0].includes('<br>'))?' wide':''}">${b.m.map(x=>`<li><span>${String(x[0]).replace(/ · /g,'\u00a0· ')}</span><b>${x[1]}</b></li>`).join('')}</ul>
       </div>
     </div>`).join(''):'<div class="empty">조건에 맞는 부스가 없어요 🥲</div>';
 }
@@ -648,8 +656,8 @@ const FL=[
  {no:'1 층',sub:'본관 1층',f:'f0',c:[['',38,'x'],['화장실',20,'r'],['진로상담실',22,'r'],['스마일실',32,'r'],['스터디실\n본부·포토',62,'y','hq'],['교장실',34,'r'],['학부모실',22,'r'],['현관',28,'r'],['',70,'x'],['성당',40,'r']]}
 ];
 const INFO={
- photo:{ico:'📸',t:'포토부스',loc:'본관 1층 스터디실',d:'추첨권을 들고 오면 인생네컷 촬영 가능! (<b style="color:var(--pink4)">11:20 마감</b>)'},
- hq:{ico:'🎟️',t:'학생회 본부 · 포토부스',loc:'본관 1층 스터디실 (반으로 나눠 운영)',d:'한쪽: 쿠폰 교환 (09:40 ~ <b style="color:var(--pink4)">11:20 마감</b>) · 11:30~12:00 쿠폰 환불 · 학급 부스 정산 · 문의 응대<br>다른 쪽: 📸 인생네컷 포토부스 (추첨권 지참 · <b style="color:var(--pink4)">11:20 마감</b>)'}
+ photo:{ico:'📸',t:'포토부스',loc:'본관 1층 스터디실',d:'추첨권을 들고 오면 인생네컷 촬영 가능! (추첨권 1장당 1번만 촬영 가능) (<b style="color:var(--pink4)">11:20 마감</b>)'},
+ hq:{ico:'🎟️',t:'학생회 본부 · 포토부스',loc:'본관 1층 스터디실 (포토부스와 공간을 반씩 나눠 사용)',d:'한쪽: 쿠폰 교환 (09:40 ~ <b style="color:var(--pink4)">11:20 마감</b>) · 11:30~12:00 학급 쿠폰 제출 · 개인 쿠폰 환불 · 문의 응대<br>다른 쪽: 📸 인생네컷 포토부스 (추첨권 지참 · 1장당 1번만 촬영 가능 · <b style="color:var(--pink4)">11:20 마감</b>)'}
 };
 function buildMap(){
   $('#floors').innerHTML=FL.map(f=>`<div class="floor"><div class="fl-head"><b>${f.no}</b><em class="${f.f==='f2'?'f2':''}">${f.sub}</em></div><div class="strip">${f.c.map(([t,w,k,id])=>{
@@ -678,7 +686,7 @@ function showMap(id){
   const b=BOOTHS.find(x=>x.n===id);if(!b)return;
   box.innerHTML=`<div class="mi-top"><span class="mi-no ${b.g===2?'g2':''}">${b.n}</span><b>${b.name}</b></div>
     <div class="tags">${tagsHTML(b)}</div><div class="mi-loc">📍 ${loc(b)}</div>${b.d?`<div class="b-desc">${b.d}</div>`:''}
-    <ul class="menu">${b.m.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul>${POSTERS[b.n]?`<button class="b-poster mi-poster" data-poster="${b.n}"><img src="${POSTERS[b.n]}" alt="${b.name} 포스터"><span>🖼️ 포스터 크게 보기</span></button>`:''}`;
+    <ul class="menu">${b.m.map(x=>`<li><span>${String(x[0]).replace(/ · /g,'\u00a0· ')}</span><b>${x[1]}</b></li>`).join('')}</ul>${POSTERS[b.n]?`<button class="b-poster mi-poster" data-poster="${b.n}"><img src="${POSTERS[b.n]}" alt="${b.name} 포스터"><span>🖼️ 포스터 크게 보기</span></button>`:''}`;
 }
 buildMap();
 $('#mapbox').addEventListener('click',e=>{const c=e.target.closest('.cell[data-id]');if(c)showMap(c.dataset.id)});
