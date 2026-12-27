@@ -373,7 +373,7 @@ body::before{
   <div class="sec"><h2>주요 장소</h2></div>
   <div class="card">
     <div class="hub"><div class="em">🎟️</div><div><b>학생회 본부</b><span>1층 스터디실 (포토부스와 공간을 반씩 나눠 사용)</span><span class="ln"><i>쿠폰 교환</i><u><span class="k">현금 → 쿠폰</span> <em class="k">(09:40 ~ 11:20)</em></u></span><span class="ln"><i>쿠폰 환불</i><u><span class="k">남은 쿠폰 → 현금</span> <em class="k">(11:30 ~ 12:00)</em></u></span><span class="ln"><i>학급 쿠폰 제출</i><u><span class="k">수익 쿠폰을 권종별로</span> <span class="k">분류하고 총수익을</span> <span class="k">기록해 제출</span> <em class="k">(11:30 ~ 12:00)</em></u></span><span class="ln"><i>문의 응대</i><u><span class="k">각종 문의사항</span> <span class="k">안내해 드려요</span></u></span></div></div>
-    <div class="hub"><div class="em">📸</div><div><b>포토부스</b><span><span class="k">1층 스터디실 · 인생네컷</span> <em class="k">(10:00 ~ 11:20)</em><br><span class="k">※ 추첨권 1장당 1회 촬영 가능</span></span></div></div>
+    <div class="hub"><div class="em">📸</div><div><b>포토부스</b><span><span class="k">1층 스터디실 · 인생네컷</span> <em class="k">(10:00 ~ 11:20)</em><br><span class="k">※ 1인당 1회 참여 가능</span><br><span class="k">(동반 촬영 시 전원 사용 처리,</span> <span class="k">1회 2장 출력)</span></span></div></div>
     <div class="hub"><div class="em">🔥</div><div><b>야외 먹거리 부스 (화기 사용)</b><span><span class="k">강당 앞 천막 6개 :</span> <span class="k">1-5 · 2-2 · 1-8 · 2-7 · 2-6 · 1-3</span></span></div></div>
     <div class="hub"><div class="em">🏫</div><div><b>교내 체험·음식 부스</b><span><span class="k">본관 2층(1학년) · 3층(2학년)</span> <span class="k">야외 배정 부스를 뺀</span> <span class="k">나머지는 각 반 교실에서</span> <span class="k">운영해요</span></span></div></div>
   </div>
@@ -657,8 +657,8 @@ const FL=[
  {no:'1 층',sub:'본관 1층',f:'f0',c:[['',38,'x'],['화장실',20,'r'],['진로상담실',22,'r'],['스마일실',32,'r'],['스터디실\n본부·포토',62,'y','hq'],['교장실',34,'r'],['학부모실',22,'r'],['현관',28,'r'],['',70,'x'],['성당',40,'r']]}
 ];
 const INFO={
- photo:{ico:'📸',t:'포토부스',loc:'본관 1층 스터디실',d:'추첨권을 들고 오면 인생네컷 촬영 가능! (추첨권 1장당 1번만 촬영 가능) (<b style="color:var(--pink4)">11:20 마감</b>)'},
- hq:{ico:'🎟️',t:'학생회 본부 · 포토부스',loc:'본관 1층 스터디실 (포토부스와 공간을 반씩 나눠 사용)',d:'한쪽: 쿠폰 교환 (09:40 ~ <b style="color:var(--pink4)">11:20 마감</b>) · 11:30~12:00 학급 쿠폰 제출 · 개인 쿠폰 환불 · 문의 응대<br>다른 쪽: 📸 인생네컷 포토부스 (추첨권 지참 · 1장당 1번만 촬영 가능 · <b style="color:var(--pink4)">11:20 마감</b>)'}
+ photo:{ico:'📸',t:'포토부스',loc:'본관 1층 스터디실',d:'추첨권을 들고 오면 인생네컷 촬영 가능! (1인당 1회 참여 가능 · 동반 촬영 시 전원 사용 처리 · 1회 2장 출력) (<b style="color:var(--pink4)">11:20 마감</b>)'},
+ hq:{ico:'🎟️',t:'학생회 본부 · 포토부스',loc:'본관 1층 스터디실 (포토부스와 공간을 반씩 나눠 사용)',d:'한쪽: 쿠폰 교환 (09:40 ~ <b style="color:var(--pink4)">11:20 마감</b>) · 11:30~12:00 학급 쿠폰 제출 · 개인 쿠폰 환불 · 문의 응대<br>다른 쪽: 📸 인생네컷 포토부스 (추첨권 지참 · 1인당 1회 참여 가능 · 동반 촬영 시 전원 사용 처리 · <b style="color:var(--pink4)">11:20 마감</b>)'}
 };
 function buildMap(){
   $('#floors').innerHTML=FL.map(f=>`<div class="floor"><div class="fl-head"><b>${f.no}</b><em class="${f.f==='f2'?'f2':''}">${f.sub}</em></div><div class="strip">${f.c.map(([t,w,k,id])=>{
